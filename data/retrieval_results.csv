@@ -1,0 +1,81 @@
+version,query,video_index,MRR,top5,P@1,Hit@1,P@3,Hit@3,P@5,Hit@5,P@10,Hit@10
+A_transcript_only,Artemis II rocket rolling out to the launch pad,1,0.0,06_clip_004; 06_clip_001; 02_clip_012; 03_clip_002; 02_clip_018,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+A_transcript_only,giant moon rocket being moved to its launch site,1,0.0,04_clip_001; 06_clip_001; 06_clip_004; 02_clip_012; 02_clip_018,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+A_transcript_only,Perseverance rover landing on Mars,2,1.0,02_clip_015; 02_clip_018; 02_clip_013; 02_clip_016; 02_clip_017,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0
+A_transcript_only,first sounds recorded on the Martian surface,2,1.0,02_clip_018; 02_clip_013; 02_clip_016; 02_clip_017; 04_clip_003,1.0,1.0,1.0,1.0,0.8,1.0,0.5,1.0
+A_transcript_only,astronauts installing new solar arrays on the space station,3,1.0,03_clip_000; 03_clip_006; 03_clip_010; 03_clip_001; 03_clip_009,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+A_transcript_only,animation explaining a spacewalk outside the ISS,3,1.0,03_clip_000; 03_clip_014; 04_clip_005; 02_clip_018; 03_clip_015,1.0,1.0,0.6666666666666666,1.0,0.6,1.0,0.7,1.0
+A_transcript_only,James Webb Space Telescope mission overview,4,1.0,04_clip_000; 04_clip_004; 04_clip_002; 04_clip_001; 04_clip_003,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0
+A_transcript_only,infrared space observatory that follows Hubble,4,1.0,04_clip_003; 04_clip_000; 04_clip_001; 03_clip_000; 02_clip_018,1.0,1.0,1.0,1.0,0.6,1.0,0.5,1.0
+A_transcript_only,hurricanes rapidly intensifying seen from space,5,1.0,05_clip_003; 05_clip_004; 05_clip_001; 05_clip_002; 05_clip_000,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0
+A_transcript_only,"Harvey, Irma and Maria storms",5,1.0,05_clip_000; 05_clip_001; 05_clip_004; 05_clip_003; 05_clip_002,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0
+A_transcript_only,Apollo 11 anniversary message from the NASA administrator,6,1.0,06_clip_001; 06_clip_003; 06_clip_004; 06_clip_002; 04_clip_000,1.0,1.0,1.0,1.0,0.8,1.0,0.5,1.0
+A_transcript_only,legacy of the first moon landing in 1969,6,1.0,06_clip_001; 06_clip_002; 06_clip_004; 06_clip_000; 06_clip_003,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0
+A_transcript_only,X-59 quiet supersonic aircraft,7,1.0,07_clip_001; 07_clip_002; 07_clip_004; 07_clip_000; 02_clip_017,1.0,1.0,1.0,1.0,0.8,1.0,0.4,1.0
+A_transcript_only,artist who makes 3D images for an experimental plane,7,1.0,07_clip_000; 07_clip_001; 07_clip_002; 07_clip_004; 04_clip_004,1.0,1.0,1.0,1.0,0.8,1.0,0.5,1.0
+A_transcript_only,solar eclipse viewed from a high-altitude aircraft,8,0.0,07_clip_002; 03_clip_000; 04_clip_002; 02_clip_013; 07_clip_004,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+A_transcript_only,"eclipse photographed from 50,000 feet",8,0.0,02_clip_018; 02_clip_013; 02_clip_015; 06_clip_004; 06_clip_001,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+A_transcript_only,3D-printed rocket engine hot fire test,9,0.0,07_clip_000; 07_clip_001; 07_clip_004; 04_clip_001; 06_clip_001,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+A_transcript_only,rotating detonation engine firing on a test stand,9,0.0,02_clip_012; 03_clip_004; 03_clip_007; 02_clip_015; 02_clip_016,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+A_transcript_only,astronauts practising water survival training,10,0.0,04_clip_005; 03_clip_000; 02_clip_017; 02_clip_015; 03_clip_006,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+A_transcript_only,crew training for an emergency landing at sea,10,0.0,03_clip_013; 03_clip_000; 03_clip_006; 02_clip_015; 03_clip_014,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+B_vision_only,Artemis II rocket rolling out to the launch pad,1,1.0,01_clip_021; 01_clip_019; 01_clip_005; 01_clip_023; 01_clip_015,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B_vision_only,giant moon rocket being moved to its launch site,1,1.0,01_clip_020; 01_clip_014; 01_clip_005; 01_clip_019; 01_clip_021,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B_vision_only,Perseverance rover landing on Mars,2,1.0,02_clip_000; 02_clip_014; 02_clip_012; 02_clip_010; 02_clip_005,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B_vision_only,first sounds recorded on the Martian surface,2,1.0,02_clip_011; 02_clip_005; 02_clip_006; 02_clip_004; 02_clip_014,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B_vision_only,astronauts installing new solar arrays on the space station,3,1.0,03_clip_008; 03_clip_015; 03_clip_000; 03_clip_014; 03_clip_011,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B_vision_only,animation explaining a spacewalk outside the ISS,3,1.0,03_clip_009; 03_clip_006; 03_clip_013; 03_clip_005; 03_clip_001,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B_vision_only,James Webb Space Telescope mission overview,4,1.0,04_clip_005; 01_clip_021; 02_clip_003; 08_clip_002; 01_clip_019,1.0,1.0,0.3333333333333333,1.0,0.2,1.0,0.1,1.0
+B_vision_only,infrared space observatory that follows Hubble,4,1.0,04_clip_000; 08_clip_002; 09_clip_002; 04_clip_005; 05_clip_005,1.0,1.0,0.3333333333333333,1.0,0.4,1.0,0.2,1.0
+B_vision_only,hurricanes rapidly intensifying seen from space,5,1.0,05_clip_001; 05_clip_002; 05_clip_003; 04_clip_005; 08_clip_002,1.0,1.0,1.0,1.0,0.6,1.0,0.4,1.0
+B_vision_only,"Harvey, Irma and Maria storms",5,1.0,05_clip_003; 05_clip_002; 05_clip_001; 05_clip_004; 10_clip_000,1.0,1.0,1.0,1.0,0.8,1.0,0.4,1.0
+B_vision_only,Apollo 11 anniversary message from the NASA administrator,6,1.0,06_clip_000; 06_clip_005; 01_clip_005; 06_clip_003; 02_clip_000,1.0,1.0,0.6666666666666666,1.0,0.6,1.0,0.4,1.0
+B_vision_only,legacy of the first moon landing in 1969,6,0.0,01_clip_005; 02_clip_014; 01_clip_021; 02_clip_000; 01_clip_019,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+B_vision_only,X-59 quiet supersonic aircraft,7,0.16666666666666666,02_clip_011; 01_clip_000; 03_clip_004; 06_clip_001; 01_clip_010,0.0,0.0,0.0,0.0,0.0,0.0,0.1,1.0
+B_vision_only,artist who makes 3D images for an experimental plane,7,0.0,02_clip_001; 04_clip_004; 02_clip_017; 02_clip_004; 02_clip_006,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+B_vision_only,solar eclipse viewed from a high-altitude aircraft,8,0.0,01_clip_026; 01_clip_025; 01_clip_018; 01_clip_027; 04_clip_005,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+B_vision_only,"eclipse photographed from 50,000 feet",8,0.14285714285714285,01_clip_026; 05_clip_005; 01_clip_025; 02_clip_009; 01_clip_027,0.0,0.0,0.0,0.0,0.0,0.0,0.1,1.0
+B_vision_only,3D-printed rocket engine hot fire test,9,1.0,09_clip_001; 09_clip_005; 09_clip_000; 01_clip_012; 01_clip_026,1.0,1.0,1.0,1.0,0.6,1.0,0.3,1.0
+B_vision_only,rotating detonation engine firing on a test stand,9,1.0,09_clip_005; 09_clip_001; 04_clip_001; 09_clip_007; 09_clip_003,1.0,1.0,0.6666666666666666,1.0,0.8,1.0,0.8,1.0
+B_vision_only,astronauts practising water survival training,10,1.0,10_clip_003; 10_clip_001; 10_clip_004; 08_clip_000; 03_clip_013,1.0,1.0,1.0,1.0,0.6,1.0,0.3,1.0
+B_vision_only,crew training for an emergency landing at sea,10,1.0,10_clip_001; 10_clip_003; 08_clip_000; 10_clip_004; 10_clip_000,1.0,1.0,0.6666666666666666,1.0,0.8,1.0,0.5,1.0
+C_generated_metadata,Artemis II rocket rolling out to the launch pad,1,1.0,01_clip_021; 01_clip_019; 01_clip_005; 01_clip_020; 01_clip_014,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+C_generated_metadata,giant moon rocket being moved to its launch site,1,1.0,01_clip_019; 01_clip_020; 01_clip_014; 01_clip_021; 01_clip_005,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+C_generated_metadata,Perseverance rover landing on Mars,2,1.0,02_clip_018; 02_clip_015; 02_clip_012; 02_clip_013; 02_clip_000,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+C_generated_metadata,first sounds recorded on the Martian surface,2,1.0,02_clip_011; 02_clip_005; 02_clip_006; 02_clip_004; 02_clip_002,1.0,1.0,1.0,1.0,1.0,1.0,0.9,1.0
+C_generated_metadata,astronauts installing new solar arrays on the space station,3,1.0,03_clip_009; 03_clip_001; 03_clip_006; 03_clip_015; 03_clip_000,1.0,1.0,1.0,1.0,1.0,1.0,0.9,1.0
+C_generated_metadata,animation explaining a spacewalk outside the ISS,3,1.0,03_clip_006; 04_clip_005; 03_clip_009; 08_clip_003; 03_clip_014,1.0,1.0,0.6666666666666666,1.0,0.6,1.0,0.6,1.0
+C_generated_metadata,James Webb Space Telescope mission overview,4,1.0,04_clip_000; 04_clip_004; 04_clip_003; 04_clip_001; 04_clip_002,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0
+C_generated_metadata,infrared space observatory that follows Hubble,4,1.0,04_clip_001; 04_clip_000; 04_clip_003; 08_clip_002; 04_clip_004,1.0,1.0,1.0,1.0,0.8,1.0,0.4,1.0
+C_generated_metadata,hurricanes rapidly intensifying seen from space,5,1.0,05_clip_003; 05_clip_001; 05_clip_002; 05_clip_000; 05_clip_004,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0
+C_generated_metadata,"Harvey, Irma and Maria storms",5,1.0,05_clip_000; 05_clip_003; 05_clip_001; 05_clip_002; 05_clip_004,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0
+C_generated_metadata,Apollo 11 anniversary message from the NASA administrator,6,1.0,06_clip_001; 06_clip_003; 06_clip_004; 06_clip_005; 06_clip_002,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0
+C_generated_metadata,legacy of the first moon landing in 1969,6,1.0,06_clip_002; 06_clip_001; 06_clip_000; 06_clip_004; 02_clip_018,1.0,1.0,1.0,1.0,0.8,1.0,0.5,1.0
+C_generated_metadata,X-59 quiet supersonic aircraft,7,1.0,07_clip_002; 07_clip_001; 02_clip_011; 01_clip_000; 07_clip_000,1.0,1.0,0.6666666666666666,1.0,0.6,1.0,0.4,1.0
+C_generated_metadata,artist who makes 3D images for an experimental plane,7,1.0,07_clip_000; 07_clip_001; 02_clip_003; 02_clip_004; 04_clip_004,1.0,1.0,0.6666666666666666,1.0,0.4,1.0,0.2,1.0
+C_generated_metadata,solar eclipse viewed from a high-altitude aircraft,8,0.1,01_clip_025; 01_clip_026; 01_clip_024; 01_clip_021; 02_clip_003,0.0,0.0,0.0,0.0,0.0,0.0,0.1,1.0
+C_generated_metadata,"eclipse photographed from 50,000 feet",8,0.1111111111111111,01_clip_003; 01_clip_025; 01_clip_026; 05_clip_005; 01_clip_027,0.0,0.0,0.0,0.0,0.0,0.0,0.1,1.0
+C_generated_metadata,3D-printed rocket engine hot fire test,9,1.0,09_clip_005; 09_clip_001; 09_clip_000; 09_clip_006; 07_clip_001,1.0,1.0,1.0,1.0,0.8,1.0,0.4,1.0
+C_generated_metadata,rotating detonation engine firing on a test stand,9,1.0,09_clip_005; 09_clip_001; 02_clip_012; 09_clip_006; 09_clip_007,1.0,1.0,0.6666666666666666,1.0,0.8,1.0,0.6,1.0
+C_generated_metadata,astronauts practising water survival training,10,1.0,10_clip_001; 10_clip_003; 07_clip_003; 08_clip_001; 10_clip_004,1.0,1.0,0.6666666666666666,1.0,0.6,1.0,0.3,1.0
+C_generated_metadata,crew training for an emergency landing at sea,10,1.0,10_clip_001; 03_clip_013; 10_clip_003; 10_clip_004; 10_clip_000,1.0,1.0,0.6666666666666666,1.0,0.8,1.0,0.4,1.0
+D_metadata_+_transcript,Artemis II rocket rolling out to the launch pad,1,1.0,01_clip_021; 01_clip_019; 01_clip_005; 01_clip_020; 01_clip_014,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+D_metadata_+_transcript,giant moon rocket being moved to its launch site,1,1.0,01_clip_019; 01_clip_020; 01_clip_014; 01_clip_021; 01_clip_005,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+D_metadata_+_transcript,Perseverance rover landing on Mars,2,1.0,02_clip_018; 02_clip_013; 02_clip_015; 02_clip_012; 02_clip_000,1.0,1.0,1.0,1.0,1.0,1.0,0.9,1.0
+D_metadata_+_transcript,first sounds recorded on the Martian surface,2,1.0,02_clip_011; 02_clip_005; 02_clip_006; 02_clip_018; 02_clip_004,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+D_metadata_+_transcript,astronauts installing new solar arrays on the space station,3,1.0,03_clip_009; 03_clip_001; 03_clip_006; 03_clip_000; 03_clip_015,1.0,1.0,1.0,1.0,1.0,1.0,0.9,1.0
+D_metadata_+_transcript,animation explaining a spacewalk outside the ISS,3,1.0,03_clip_006; 04_clip_005; 08_clip_003; 01_clip_009; 03_clip_012,1.0,1.0,0.3333333333333333,1.0,0.4,1.0,0.5,1.0
+D_metadata_+_transcript,James Webb Space Telescope mission overview,4,1.0,04_clip_000; 04_clip_004; 04_clip_003; 04_clip_002; 04_clip_001,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0
+D_metadata_+_transcript,infrared space observatory that follows Hubble,4,1.0,04_clip_001; 04_clip_000; 04_clip_003; 08_clip_002; 04_clip_004,1.0,1.0,1.0,1.0,0.8,1.0,0.5,1.0
+D_metadata_+_transcript,hurricanes rapidly intensifying seen from space,5,1.0,05_clip_003; 05_clip_002; 05_clip_001; 05_clip_000; 05_clip_004,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0
+D_metadata_+_transcript,"Harvey, Irma and Maria storms",5,1.0,05_clip_000; 05_clip_003; 05_clip_001; 05_clip_002; 05_clip_004,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0
+D_metadata_+_transcript,Apollo 11 anniversary message from the NASA administrator,6,1.0,06_clip_001; 06_clip_003; 06_clip_004; 06_clip_002; 06_clip_005,1.0,1.0,1.0,1.0,1.0,1.0,0.6,1.0
+D_metadata_+_transcript,legacy of the first moon landing in 1969,6,1.0,06_clip_002; 06_clip_001; 06_clip_000; 02_clip_018; 06_clip_004,1.0,1.0,1.0,1.0,0.8,1.0,0.5,1.0
+D_metadata_+_transcript,X-59 quiet supersonic aircraft,7,1.0,07_clip_001; 07_clip_002; 02_clip_011; 07_clip_004; 01_clip_000,1.0,1.0,0.6666666666666666,1.0,0.6,1.0,0.4,1.0
+D_metadata_+_transcript,artist who makes 3D images for an experimental plane,7,1.0,07_clip_000; 07_clip_001; 02_clip_003; 02_clip_004; 04_clip_004,1.0,1.0,0.6666666666666666,1.0,0.4,1.0,0.2,1.0
+D_metadata_+_transcript,solar eclipse viewed from a high-altitude aircraft,8,0.1,01_clip_025; 01_clip_026; 01_clip_024; 01_clip_021; 02_clip_003,0.0,0.0,0.0,0.0,0.0,0.0,0.1,1.0
+D_metadata_+_transcript,"eclipse photographed from 50,000 feet",8,0.1111111111111111,01_clip_003; 01_clip_025; 01_clip_026; 05_clip_005; 01_clip_027,0.0,0.0,0.0,0.0,0.0,0.0,0.1,1.0
+D_metadata_+_transcript,3D-printed rocket engine hot fire test,9,1.0,09_clip_005; 09_clip_001; 09_clip_000; 09_clip_006; 07_clip_001,1.0,1.0,1.0,1.0,0.8,1.0,0.4,1.0
+D_metadata_+_transcript,rotating detonation engine firing on a test stand,9,1.0,09_clip_005; 09_clip_001; 02_clip_012; 03_clip_004; 03_clip_007,1.0,1.0,0.6666666666666666,1.0,0.4,1.0,0.5,1.0
+D_metadata_+_transcript,astronauts practising water survival training,10,1.0,10_clip_001; 10_clip_003; 08_clip_001; 10_clip_004; 07_clip_003,1.0,1.0,0.6666666666666666,1.0,0.6,1.0,0.3,1.0
+D_metadata_+_transcript,crew training for an emergency landing at sea,10,1.0,10_clip_001; 03_clip_013; 10_clip_003; 10_clip_004; 10_clip_000,1.0,1.0,0.6666666666666666,1.0,0.8,1.0,0.4,1.0

@@ -1,0 +1,105 @@
+clip_id,source_video,nasa_id,video_index,clip_index,start_sec,end_sec,clip_path
+01_clip_000,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,0,0,30.0,clips\01_clip_000.mp4
+01_clip_001,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,1,30,60.0,clips\01_clip_001.mp4
+01_clip_002,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,2,60,90.0,clips\01_clip_002.mp4
+01_clip_003,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,3,90,120.0,clips\01_clip_003.mp4
+01_clip_004,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,4,120,150.0,clips\01_clip_004.mp4
+01_clip_005,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,5,150,180.0,clips\01_clip_005.mp4
+01_clip_006,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,6,180,210.0,clips\01_clip_006.mp4
+01_clip_007,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,7,210,240.0,clips\01_clip_007.mp4
+01_clip_008,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,8,240,270.0,clips\01_clip_008.mp4
+01_clip_009,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,9,270,300.0,clips\01_clip_009.mp4
+01_clip_010,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,10,300,330.0,clips\01_clip_010.mp4
+01_clip_011,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,11,330,360.0,clips\01_clip_011.mp4
+01_clip_012,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,12,360,390.0,clips\01_clip_012.mp4
+01_clip_013,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,13,390,420.0,clips\01_clip_013.mp4
+01_clip_014,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,14,420,450.0,clips\01_clip_014.mp4
+01_clip_015,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,15,450,480.0,clips\01_clip_015.mp4
+01_clip_016,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,16,480,510.0,clips\01_clip_016.mp4
+01_clip_017,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,17,510,540.0,clips\01_clip_017.mp4
+01_clip_018,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,18,540,570.0,clips\01_clip_018.mp4
+01_clip_019,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,19,570,600.0,clips\01_clip_019.mp4
+01_clip_020,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,20,600,630.0,clips\01_clip_020.mp4
+01_clip_021,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,21,630,660.0,clips\01_clip_021.mp4
+01_clip_022,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,22,660,690.0,clips\01_clip_022.mp4
+01_clip_023,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,23,690,720.0,clips\01_clip_023.mp4
+01_clip_024,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,24,720,750.0,clips\01_clip_024.mp4
+01_clip_025,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,25,750,780.0,clips\01_clip_025.mp4
+01_clip_026,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,26,780,810.0,clips\01_clip_026.mp4
+01_clip_027,01_KSC-01172026-Artemis_II_Rollout_B_Roll_Package.mp4,KSC-01172026-Artemis II_Rollout_B Roll_Package,1,27,810,819.8,clips\01_clip_027.mp4
+02_clip_000,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,0,0,30.0,clips\02_clip_000.mp4
+02_clip_001,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,1,30,60.0,clips\02_clip_001.mp4
+02_clip_002,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,2,60,90.0,clips\02_clip_002.mp4
+02_clip_003,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,3,90,120.0,clips\02_clip_003.mp4
+02_clip_004,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,4,120,150.0,clips\02_clip_004.mp4
+02_clip_005,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,5,150,180.0,clips\02_clip_005.mp4
+02_clip_006,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,6,180,210.0,clips\02_clip_006.mp4
+02_clip_007,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,7,210,240.0,clips\02_clip_007.mp4
+02_clip_008,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,8,240,270.0,clips\02_clip_008.mp4
+02_clip_009,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,9,270,300.0,clips\02_clip_009.mp4
+02_clip_010,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,10,300,330.0,clips\02_clip_010.mp4
+02_clip_011,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,11,330,360.0,clips\02_clip_011.mp4
+02_clip_012,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,12,360,390.0,clips\02_clip_012.mp4
+02_clip_013,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,13,390,420.0,clips\02_clip_013.mp4
+02_clip_014,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,14,420,450.0,clips\02_clip_014.mp4
+02_clip_015,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,15,450,480.0,clips\02_clip_015.mp4
+02_clip_016,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,16,480,510.0,clips\02_clip_016.mp4
+02_clip_017,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,17,510,540.0,clips\02_clip_017.mp4
+02_clip_018,02_NHQ_2021_0222_VF_NASA_Provides_First_Front-Row_Seat_to_Perse.mp4,NHQ_2021_0222_VF_NASA Provides First Front-Row Seat to Perseverance Rover’s Landing on Mars,2,18,540,569.6,clips\02_clip_018.mp4
+03_clip_000,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,0,0,30.0,clips\03_clip_000.mp4
+03_clip_001,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,1,30,60.0,clips\03_clip_001.mp4
+03_clip_002,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,2,60,90.0,clips\03_clip_002.mp4
+03_clip_003,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,3,90,120.0,clips\03_clip_003.mp4
+03_clip_004,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,4,120,150.0,clips\03_clip_004.mp4
+03_clip_005,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,5,150,180.0,clips\03_clip_005.mp4
+03_clip_006,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,6,180,210.0,clips\03_clip_006.mp4
+03_clip_007,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,7,210,240.0,clips\03_clip_007.mp4
+03_clip_008,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,8,240,270.0,clips\03_clip_008.mp4
+03_clip_009,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,9,270,300.0,clips\03_clip_009.mp4
+03_clip_010,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,10,300,330.0,clips\03_clip_010.mp4
+03_clip_011,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,11,330,360.0,clips\03_clip_011.mp4
+03_clip_012,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,12,360,390.0,clips\03_clip_012.mp4
+03_clip_013,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,13,390,420.0,clips\03_clip_013.mp4
+03_clip_014,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,14,420,450.0,clips\03_clip_014.mp4
+03_clip_015,03_jsc2026m000938_Animation_Explains_U_S__Spacewalks_100_And_10.mp4,jsc2026m000938_Animation_Explains_U.S._Spacewalks_100_And_101_At_The_International_Space_Station,3,15,450,479.6,clips\03_clip_015.mp4
+04_clip_000,04_James_Webb_Space_Telescope__An_Overview_1080.mp4,James_Webb_Space_Telescope__An_Overview_1080,4,0,0,30.0,clips\04_clip_000.mp4
+04_clip_001,04_James_Webb_Space_Telescope__An_Overview_1080.mp4,James_Webb_Space_Telescope__An_Overview_1080,4,1,30,60.0,clips\04_clip_001.mp4
+04_clip_002,04_James_Webb_Space_Telescope__An_Overview_1080.mp4,James_Webb_Space_Telescope__An_Overview_1080,4,2,60,90.0,clips\04_clip_002.mp4
+04_clip_003,04_James_Webb_Space_Telescope__An_Overview_1080.mp4,James_Webb_Space_Telescope__An_Overview_1080,4,3,90,120.0,clips\04_clip_003.mp4
+04_clip_004,04_James_Webb_Space_Telescope__An_Overview_1080.mp4,James_Webb_Space_Telescope__An_Overview_1080,4,4,120,150.0,clips\04_clip_004.mp4
+04_clip_005,04_James_Webb_Space_Telescope__An_Overview_1080.mp4,James_Webb_Space_Telescope__An_Overview_1080,4,5,150,166.3,clips\04_clip_005.mp4
+05_clip_000,05_GSFC_20171004_m12738_RapidIntensification.mp4,GSFC_20171004_m12738_RapidIntensification,5,0,0,30.0,clips\05_clip_000.mp4
+05_clip_001,05_GSFC_20171004_m12738_RapidIntensification.mp4,GSFC_20171004_m12738_RapidIntensification,5,1,30,60.0,clips\05_clip_001.mp4
+05_clip_002,05_GSFC_20171004_m12738_RapidIntensification.mp4,GSFC_20171004_m12738_RapidIntensification,5,2,60,90.0,clips\05_clip_002.mp4
+05_clip_003,05_GSFC_20171004_m12738_RapidIntensification.mp4,GSFC_20171004_m12738_RapidIntensification,5,3,90,120.0,clips\05_clip_003.mp4
+05_clip_004,05_GSFC_20171004_m12738_RapidIntensification.mp4,GSFC_20171004_m12738_RapidIntensification,5,4,120,150.0,clips\05_clip_004.mp4
+05_clip_005,05_GSFC_20171004_m12738_RapidIntensification.mp4,GSFC_20171004_m12738_RapidIntensification,5,5,150,153.9,clips\05_clip_005.mp4
+06_clip_000,06_A_message_from_NASA_Administrator_Bill_Nelson_on_the_55th_An.mp4,A message from NASA Administrator Bill Nelson on the 55th Anniversary of Apollo 11,6,0,0,30.0,clips\06_clip_000.mp4
+06_clip_001,06_A_message_from_NASA_Administrator_Bill_Nelson_on_the_55th_An.mp4,A message from NASA Administrator Bill Nelson on the 55th Anniversary of Apollo 11,6,1,30,60.0,clips\06_clip_001.mp4
+06_clip_002,06_A_message_from_NASA_Administrator_Bill_Nelson_on_the_55th_An.mp4,A message from NASA Administrator Bill Nelson on the 55th Anniversary of Apollo 11,6,2,60,90.0,clips\06_clip_002.mp4
+06_clip_003,06_A_message_from_NASA_Administrator_Bill_Nelson_on_the_55th_An.mp4,A message from NASA Administrator Bill Nelson on the 55th Anniversary of Apollo 11,6,3,90,120.0,clips\06_clip_003.mp4
+06_clip_004,06_A_message_from_NASA_Administrator_Bill_Nelson_on_the_55th_An.mp4,A message from NASA Administrator Bill Nelson on the 55th Anniversary of Apollo 11,6,4,120,150.0,clips\06_clip_004.mp4
+06_clip_005,06_A_message_from_NASA_Administrator_Bill_Nelson_on_the_55th_An.mp4,A message from NASA Administrator Bill Nelson on the 55th Anniversary of Apollo 11,6,5,150,177.5,clips\06_clip_005.mp4
+07_clip_000,07_NHQ20210903ARMD01.mp4,NHQ20210903ARMD01,7,0,0,30.0,clips\07_clip_000.mp4
+07_clip_001,07_NHQ20210903ARMD01.mp4,NHQ20210903ARMD01,7,1,30,60.0,clips\07_clip_001.mp4
+07_clip_002,07_NHQ20210903ARMD01.mp4,NHQ20210903ARMD01,7,2,60,90.0,clips\07_clip_002.mp4
+07_clip_003,07_NHQ20210903ARMD01.mp4,NHQ20210903ARMD01,7,3,90,120.0,clips\07_clip_003.mp4
+07_clip_004,07_NHQ20210903ARMD01.mp4,NHQ20210903ARMD01,7,4,120,142.5,clips\07_clip_004.mp4
+08_clip_000,08_2026_Solar_Eclipse___50_000_Feet.mp4,"2026 Solar Eclipse @ 50,000 Feet",8,0,0,30.0,clips\08_clip_000.mp4
+08_clip_001,08_2026_Solar_Eclipse___50_000_Feet.mp4,"2026 Solar Eclipse @ 50,000 Feet",8,1,30,60.0,clips\08_clip_001.mp4
+08_clip_002,08_2026_Solar_Eclipse___50_000_Feet.mp4,"2026 Solar Eclipse @ 50,000 Feet",8,2,60,90.0,clips\08_clip_002.mp4
+08_clip_003,08_2026_Solar_Eclipse___50_000_Feet.mp4,"2026 Solar Eclipse @ 50,000 Feet",8,3,90,92.9,clips\08_clip_003.mp4
+09_clip_000,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,0,0,30.0,clips\09_clip_000.mp4
+09_clip_001,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,1,30,60.0,clips\09_clip_001.mp4
+09_clip_002,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,2,60,90.0,clips\09_clip_002.mp4
+09_clip_003,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,3,90,120.0,clips\09_clip_003.mp4
+09_clip_004,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,4,120,150.0,clips\09_clip_004.mp4
+09_clip_005,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,5,150,180.0,clips\09_clip_005.mp4
+09_clip_006,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,6,180,210.0,clips\09_clip_006.mp4
+09_clip_007,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,7,210,240.0,clips\09_clip_007.mp4
+09_clip_008,09_PN068_HF-12-hd_09-27-2023.mp4,PN068 HF-12-hd 09-27-2023,9,8,240,260.3,clips\09_clip_008.mp4
+10_clip_000,10_KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554.mp4,KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554,10,0,0,30.0,clips\10_clip_000.mp4
+10_clip_001,10_KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554.mp4,KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554,10,1,30,60.0,clips\10_clip_001.mp4
+10_clip_002,10_KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554.mp4,KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554,10,2,60,90.0,clips\10_clip_002.mp4
+10_clip_003,10_KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554.mp4,KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554,10,3,90,120.0,clips\10_clip_003.mp4
+10_clip_004,10_KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554.mp4,KSC-20201001-MH-GEB01_0001-Crew-2_Astronaut_Training-3259554,10,4,120,124.7,clips\10_clip_004.mp4

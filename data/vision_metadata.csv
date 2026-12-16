@@ -1,0 +1,105 @@
+clip_id,vision_json_valid,labels_valid,setting,lighting,scene_type,people_present,shot_type,visual_description
+01_clip_000,True,True,outdoor,daylight,event,no,single,Rocket in launch facility under cloudy sky.
+01_clip_001,True,True,outdoor,daylight,event,no,single,A white water truck parked near a large industrial structure.
+01_clip_002,True,True,outdoor,daylight,event,yes,single,A water truck sprays water near a large industrial structure.
+01_clip_003,True,True,outdoor,daylight,event,no,single,Road leading to a large building with a rocket launch structure.
+01_clip_004,True,True,outdoor,daylight,event,no,single,American flag displayed in front of a rocket launch vehicle.
+01_clip_005,True,True,outdoor,daylight,event,no,single,A large rocket on a launch pad with an American flag and Artemis logo.
+01_clip_006,True,True,outdoor,daylight,event,no,single,"Close-up of a rocket with checkered pattern, railing, and banner with stars."
+01_clip_007,True,False,outdoor,daylight,none,no,single,Close-up of a textured wall with pipes and a white cylindrical object.
+01_clip_008,True,True,outdoor,daylight,animation,no,single,Close-up of a cylindrical structure with checkered patterns and pipes against an orange wall.
+01_clip_009,True,True,outdoor,daylight,animation,no,single,Close-up of a rocket and a building facade with checkered patterns.
+01_clip_010,True,True,outdoor,daylight,event,no,single,Close-up of a rocket with 'America' logo against clear blue sky.
+01_clip_011,True,True,outdoor,daylight,event,no,single,"Rocket on launch pad under clear blue sky, road leading to it."
+01_clip_012,True,True,outdoor,daylight,event,no,single,Close-up of rocket stages with 'America 250' text and checkered patterns.
+01_clip_013,True,True,outdoor,daylight,event,no,single,"Rocket on launch pad with support structure, clear blue sky."
+01_clip_014,True,True,outdoor,daylight,event,no,single,A large rocket on a launch pad under a clear blue sky.
+01_clip_015,True,True,outdoor,daylight,event,no,single,"Rocket on launch pad under clear blue sky, road leading to it."
+01_clip_016,True,True,outdoor,daylight,event,no,single,"Rocket on launchpad under clear blue sky, surrounded by greenery."
+01_clip_017,True,True,outdoor,daylight,event,no,single,Rocket on launch pad with support structures and clear sky.
+01_clip_018,True,True,outdoor,daylight,event,no,single,Rocket on launch pad under bright sunlight.
+01_clip_019,True,True,outdoor,daylight,event,no,single,A large rocket with 'Artemis' branding on a launch pad under a clear blue sky.
+01_clip_020,True,True,outdoor,daylight,event,no,single,A large rocket on a launch pad under a clear blue sky.
+01_clip_021,True,True,outdoor,daylight,event,no,single,A large rocket labeled Artemis on a launch pad under a clear blue sky.
+01_clip_022,True,True,outdoor,daylight,event,no,single,NASA rocket on launchpad under clear blue sky
+01_clip_023,True,True,outdoor,daylight,event,no,single,Rocket on launch pad under clear blue sky.
+01_clip_024,True,True,outdoor,daylight,event,no,single,Silhouetted rocket launch site against setting sun.
+01_clip_025,True,True,outdoor,daylight,event,no,single,Silhouettes of rocket launch structures against setting sun.
+01_clip_026,True,True,outdoor,daylight,event,no,single,Silhouettes of rocket launch structures against a setting sun.
+01_clip_027,True,True,outdoor,daylight,event,no,single,Silhouettes of rocket launch facilities against a setting sun.
+02_clip_000,True,True,outdoor,artificial,news,no,none,NASA press release text about Perseverance rover landing on Mars.
+02_clip_001,True,True,outdoor,low-light,animation,no,none,"A close-up view of a textured, reddish-brown surface."
+02_clip_002,True,True,space,artificial,animation,no,single,"Close-up view of a textured, reddish-brown surface resembling Mars' surface."
+02_clip_003,True,True,space,artificial,animation,no,single,Aerial view of a Martian landscape with sand dunes and small rock formations.
+02_clip_004,True,True,space,artificial,animation,no,single,"A close-up view of a textured, reddish-brown surface resembling Martian terrain."
+02_clip_005,True,True,space,artificial,animation,no,none,"Close-up view of textured, reddish-brown Martian surface with ripples and small craters."
+02_clip_006,True,True,outdoor,low-light,animation,no,none,"Close-up view of a textured, dusty surface resembling Martian terrain."
+02_clip_007,True,True,indoor,artificial,animation,no,single,Close-up view of a metallic surface with circular holes and a triangular light source.
+02_clip_008,True,True,indoor,artificial,documentary,no,single,Close-up of a coiled copper wire on a white surface.
+02_clip_009,True,True,outdoor,daylight,event,no,single,A close-up view of a structure with debris falling against a clear sky.
+02_clip_010,True,True,outdoor,daylight,documentary,no,single,"A rover on Mars with a rocky, barren landscape in the background."
+02_clip_011,True,True,animation,artificial,animation,no,none,Black background with white text 'FIRST SOUNDS FROM MARS' and audio waveform.
+02_clip_012,True,True,indoor,artificial,event,yes,group,People in a control room with monitors displaying 'Perseverance Rover's Descent and Touchdown on Mars Onboard Camera Views'.
+02_clip_013,True,True,outdoor,artificial,animation,no,single,"A close-up view of a reddish-brown surface, possibly Mars, with small specks scattered across it."
+02_clip_014,True,True,space,artificial,animation,no,single,A Martian landscape with craters and a small rover in the bottom left corner.
+02_clip_015,True,True,animation,artificial,animation,no,none,"Close-up view of Mars' surface with textured, reddish-brown terrain."
+02_clip_016,True,True,animation,artificial,animation,no,single,A Martian landscape with a circular feature and surrounding terrain.
+02_clip_017,True,True,indoor,artificial,animation,no,single,"Close-up views of cables, a metallic surface with holes, and a textured floor."
+02_clip_018,True,True,animation,artificial,animation,no,none,"A gradient background with small, abstract shapes at the bottom."
+03_clip_000,True,True,space,artificial,animation,no,single,Space station structure with Earth in background
+03_clip_001,True,True,animation,artificial,animation,no,single,A detailed view of a space station with various modules and equipment.
+03_clip_002,True,True,animation,artificial,animation,no,single,Close-up of robotic arm with American flag and NASA logo on spacecraft.
+03_clip_003,True,True,animation,artificial,animation,no,single,A robotic arm with NASA logo on it is attached to a space station.
+03_clip_004,True,True,animation,artificial,animation,no,single,A robot in a futuristic setting with blue and white structures.
+03_clip_005,True,True,animation,artificial,animation,no,single,A detailed view of a space station's interior with various equipment and structures.
+03_clip_006,True,True,animation,artificial,animation,no,single,A spacewalk scene showing astronauts working on a satellite structure.
+03_clip_007,True,True,animation,artificial,animation,no,single,Robotic arm manipulating satellite components in space.
+03_clip_008,True,True,animation,artificial,animation,no,single,Close-up view of a space station module with various equipment and solar panels.
+03_clip_009,True,True,animation,artificial,animation,yes,single,A spacewalk scene showing an astronaut outside a spacecraft.
+03_clip_010,True,True,animation,artificial,animation,no,single,Close-up view of a robotic arm and mechanical components in space.
+03_clip_011,True,True,animation,artificial,animation,no,single,A detailed view of a space station structure with various components and blue thrusters.
+03_clip_012,True,True,animation,artificial,animation,no,single,A detailed view of a space station structure with blue cylindrical components.
+03_clip_013,True,True,animation,daylight,animation,no,single,A detailed view of a space station with astronauts working on it.
+03_clip_014,True,True,animation,artificial,animation,no,single,Close-up view of a satellite with solar panels and various components.
+03_clip_015,True,True,animation,daylight,animation,no,single,Space station with robotic arm and solar panels against Earth's horizon.
+04_clip_000,True,True,animation,artificial,animation,no,single,"A planet and star against a starry background, text mentions extending Hubble discoveries."
+04_clip_001,True,True,animation,artificial,animation,no,single,A spacecraft with a thruster emitting blue flame against Earth's atmosphere.
+04_clip_002,True,True,animation,artificial,animation,no,single,"Rocket launching into space, leaving Earth's atmosphere behind."
+04_clip_003,True,True,studio,artificial,animation,no,single,crumpled reflective material with text overlay about blocking light
+04_clip_004,True,True,indoor,artificial,documentary,no,single,"Close-up view of a large, hexagonal structure with yellow panels."
+04_clip_005,True,True,animation,artificial,animation,no,single,"Spacecraft in orbit above Earth, stars and lens flare visible."
+05_clip_000,True,True,outdoor,daylight,event,no,single,A ship is being pulled by a cable in rough seas near a dock.
+05_clip_001,True,True,space,daylight,animation,no,single,Satellite view showing Hurricane Maria over the Caribbean Sea.
+05_clip_002,True,True,outdoor,low-light,animation,no,single,Satellite image showing Hurricane Harvey approaching Texas coast.
+05_clip_003,True,True,animation,artificial,animation,no,none,"Satellite images of hurricanes Harvey, Irma, Jose, and Maria"
+05_clip_004,True,True,outdoor,daylight,documentary,no,single,A rainy street scene with a sign for 'Ciriaco Hotel Resort & Spa'.
+05_clip_005,True,True,space,daylight,animation,no,single,Earth viewed from space with sun in the background
+06_clip_000,True,True,studio,artificial,interview,yes,single,A man in a suit stands in front of NASA logos and an American flag.
+06_clip_001,True,True,indoor,artificial,documentary,no,single,A close-up view of a mechanical structure in low-light conditions.
+06_clip_002,True,True,studio,artificial,event,yes,single,A man in a suit stands in front of NASA and American flags.
+06_clip_003,True,True,studio,artificial,interview,yes,single,A man in a suit stands in front of NASA logos and flags.
+06_clip_004,True,True,outdoor,low-light,event,yes,crowd,"A large crowd of people wearing red shirts, holding up phones to take pictures."
+06_clip_005,True,True,studio,artificial,interview,yes,single,A man in a suit stands in front of NASA logos and an American flag.
+07_clip_000,True,True,animation,artificial,animation,yes,group,Silhouettes of people standing in a line against a gradient background.
+07_clip_001,True,True,studio,artificial,interview,yes,single,A man in a NASA polo shirt smiles against a textured background.
+07_clip_002,True,True,indoor,artificial,documentary,no,single,A view inside a cockpit with multiple screens displaying flight data.
+07_clip_003,True,True,studio,artificial,interview,yes,single,A man in a NASA polo shirt smiles against a textured background.
+07_clip_004,True,True,studio,artificial,interview,yes,single,A man in a NASA polo shirt smiles against a textured background.
+08_clip_000,True,True,outdoor,daylight,event,yes,single,"Pilot in cockpit wearing helmet, oxygen mask, and flight suit."
+08_clip_001,True,True,indoor,artificial,event,yes,single,A person in a space suit inside a spacecraft.
+08_clip_002,True,True,outdoor,low-light,animation,no,single,"A view from inside a spacecraft, looking out into space with stars and a planet below."
+08_clip_003,True,True,animation,artificial,animation,no,single,NASA logo on black background
+09_clip_000,True,True,outdoor,daylight,event,no,single,"NASA equipment emitting a bright, colorful flame outdoors."
+09_clip_001,True,True,outdoor,daylight,event,no,single,NASA engine testing with smoke and light emission.
+09_clip_002,True,True,outdoor,daylight,event,no,single,NASA equipment emitting light in an outdoor setting.
+09_clip_003,True,True,outdoor,daylight,event,no,single,NASA equipment emitting smoke in an outdoor setting.
+09_clip_004,True,True,outdoor,daylight,event,no,single,NASA equipment emitting light and smoke in an outdoor setting.
+09_clip_005,True,True,outdoor,daylight,event,no,single,Close-up of a NASA engine test setup emitting smoke.
+09_clip_006,True,True,outdoor,daylight,event,no,single,Steam or smoke emits from a NASA equipment setup near a traffic light.
+09_clip_007,True,True,outdoor,daylight,event,no,single,NASA equipment emitting smoke in an outdoor setting.
+09_clip_008,True,True,outdoor,daylight,event,no,single,NASA equipment emitting smoke in an outdoor setting.
+10_clip_000,True,True,outdoor,daylight,event,yes,group,Four individuals in protective gear stand on a ship deck.
+10_clip_001,True,True,outdoor,daylight,event,yes,group,Rescue team in water with inflatable raft and boat nearby.
+10_clip_002,True,True,outdoor,daylight,event,yes,single,A small boat with people on it near a capsized larger vessel in a waterway.
+10_clip_003,True,True,outdoor,daylight,event,yes,single,A capsized spacecraft being recovered by divers in a body of water.
+10_clip_004,True,True,outdoor,daylight,event,yes,group,People in scuba gear near a yellow inflatable raft on water.

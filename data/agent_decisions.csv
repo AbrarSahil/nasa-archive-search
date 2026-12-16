@@ -1,0 +1,105 @@
+clip_id,decisions
+01_clip_000,No speech: used vision only | Output passed validation
+01_clip_001,No speech: used vision only | Output passed validation
+01_clip_002,No speech: used vision only | Output passed validation
+01_clip_003,No speech: used vision only | Output passed validation
+01_clip_004,No speech: used vision only | Output passed validation
+01_clip_005,No speech: used vision only | Output passed validation
+01_clip_006,No speech: used vision only | Output passed validation
+01_clip_007,No speech: used vision only | Output passed validation
+01_clip_008,No speech: used vision only | Output passed validation
+01_clip_009,No speech: used vision only | Output passed validation
+01_clip_010,No speech: used vision only | Output passed validation
+01_clip_011,No speech: used vision only | Output passed validation
+01_clip_012,No speech: used vision only | Output passed validation
+01_clip_013,No speech: used vision only | Output passed validation
+01_clip_014,No speech: used vision only | Output passed validation
+01_clip_015,No speech: used vision only | Output passed validation
+01_clip_016,No speech: used vision only | Output passed validation
+01_clip_017,No speech: used vision only | Output passed validation
+01_clip_018,No speech: used vision only | Output passed validation
+01_clip_019,No speech: used vision only | Output passed validation
+01_clip_020,No speech: used vision only | Output passed validation
+01_clip_021,No speech: used vision only | Output passed validation
+01_clip_022,No speech: used vision only | Output passed validation
+01_clip_023,No speech: used vision only | Output passed validation
+01_clip_024,No speech: used vision only | Output passed validation
+01_clip_025,No speech: used vision only | Output passed validation
+01_clip_026,No speech: used vision only | Output passed validation
+01_clip_027,No speech: used vision only | Output passed validation
+02_clip_000,No speech: used vision only | Output passed validation
+02_clip_001,No speech: used vision only | Output passed validation
+02_clip_002,No speech: used vision only | Output passed validation
+02_clip_003,No speech: used vision only | Output passed validation
+02_clip_004,No speech: used vision only | Output passed validation
+02_clip_005,No speech: used vision only | Output passed validation
+02_clip_006,No speech: used vision only | Output passed validation
+02_clip_007,No speech: used vision only | Output passed validation
+02_clip_008,No speech: used vision only | Output passed validation
+02_clip_009,No speech: used vision only | Output passed validation
+02_clip_010,No speech: used vision only | Output passed validation
+02_clip_011,No speech: used vision only | Output passed validation
+02_clip_012,Speech found: used transcript + vision | Output passed validation
+02_clip_013,Speech found: used transcript + vision | Output passed validation
+02_clip_014,Speech found: used transcript + vision | Output passed validation
+02_clip_015,Speech found: used transcript + vision | Output passed validation
+02_clip_016,Speech found: used transcript + vision | Output passed validation
+02_clip_017,Speech found: used transcript + vision | Output passed validation
+02_clip_018,Speech found: used transcript + vision | Output passed validation
+03_clip_000,Speech found: used transcript + vision | Output passed validation
+03_clip_001,Speech found: used transcript + vision | Output passed validation
+03_clip_002,Speech found: used transcript + vision | Output passed validation
+03_clip_003,Speech found: used transcript + vision | Output passed validation
+03_clip_004,Speech found: used transcript + vision | Output passed validation
+03_clip_005,Speech found: used transcript + vision | Output passed validation
+03_clip_006,Speech found: used transcript + vision | Output passed validation
+03_clip_007,Speech found: used transcript + vision | Output passed validation
+03_clip_008,Speech found: used transcript + vision | Output passed validation
+03_clip_009,Speech found: used transcript + vision | Output passed validation
+03_clip_010,Speech found: used transcript + vision | Output passed validation
+03_clip_011,Speech found: used transcript + vision | Output passed validation
+03_clip_012,Speech found: used transcript + vision | Output passed validation
+03_clip_013,Speech found: used transcript + vision | Output passed validation
+03_clip_014,Speech found: used transcript + vision | Output passed validation
+03_clip_015,Speech found: used transcript + vision | Output passed validation
+04_clip_000,Speech found: used transcript + vision | Output passed validation
+04_clip_001,Speech found: used transcript + vision | Output passed validation
+04_clip_002,Speech found: used transcript + vision | Output passed validation
+04_clip_003,Speech found: used transcript + vision | Output passed validation
+04_clip_004,Speech found: used transcript + vision | Output passed validation
+04_clip_005,Speech found: used transcript + vision | Output passed validation
+05_clip_000,Speech found: used transcript + vision | Output passed validation
+05_clip_001,Speech found: used transcript + vision | Output passed validation
+05_clip_002,Speech found: used transcript + vision | Output passed validation
+05_clip_003,Speech found: used transcript + vision | Output passed validation
+05_clip_004,Speech found: used transcript + vision | Output passed validation
+05_clip_005,No speech: used vision only | Output passed validation
+06_clip_000,Speech found: used transcript + vision | Output passed validation
+06_clip_001,Speech found: used transcript + vision | Output passed validation
+06_clip_002,Speech found: used transcript + vision | Output passed validation
+06_clip_003,Speech found: used transcript + vision | Output passed validation
+06_clip_004,Speech found: used transcript + vision | Output passed validation
+06_clip_005,Speech found: used transcript + vision | Output passed validation
+07_clip_000,Speech found: used transcript + vision | Output passed validation
+07_clip_001,Speech found: used transcript + vision | Output passed validation
+07_clip_002,Speech found: used transcript + vision | Output passed validation
+07_clip_003,Speech found: used transcript + vision | Output passed validation
+07_clip_004,Speech found: used transcript + vision | Output passed validation
+08_clip_000,No speech: used vision only | Output passed validation
+08_clip_001,No speech: used vision only | Output passed validation
+08_clip_002,No speech: used vision only | Output passed validation
+08_clip_003,No speech: used vision only | Output passed validation
+09_clip_000,No speech: used vision only | Output passed validation
+09_clip_001,No speech: used vision only | Output passed validation
+09_clip_002,No speech: used vision only | Output passed validation
+09_clip_003,No speech: used vision only | Output passed validation
+09_clip_004,No speech: used vision only | Output passed validation
+09_clip_005,No speech: used vision only | Output passed validation
+09_clip_006,No speech: used vision only | Output passed validation
+09_clip_007,No speech: used vision only | Output passed validation
+09_clip_008,No speech: used vision only | Output passed validation
+10_clip_000,No speech: used vision only | Output passed validation
+10_clip_001,No speech: used vision only | Output passed validation
+10_clip_002,No speech: used vision only | Output passed validation
+10_clip_003,No speech: used vision only | Output passed validation
+10_clip_004,No speech: used vision only | Output passed validation

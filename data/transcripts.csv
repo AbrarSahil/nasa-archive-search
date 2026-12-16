@@ -1,0 +1,105 @@
+clip_id,video_index,transcript,n_words
+01_clip_000,1,,0
+01_clip_001,1,,0
+01_clip_002,1,,0
+01_clip_003,1,,0
+01_clip_004,1,,0
+01_clip_005,1,,0
+01_clip_006,1,,0
+01_clip_007,1,,0
+01_clip_008,1,,0
+01_clip_009,1,,0
+01_clip_010,1,,0
+01_clip_011,1,,0
+01_clip_012,1,,0
+01_clip_013,1,,0
+01_clip_014,1,,0
+01_clip_015,1,,0
+01_clip_016,1,,0
+01_clip_017,1,,0
+01_clip_018,1,,0
+01_clip_019,1,,0
+01_clip_020,1,,0
+01_clip_021,1,,0
+01_clip_022,1,,0
+01_clip_023,1,,0
+01_clip_024,1,,0
+01_clip_025,1,,0
+01_clip_026,1,,0
+01_clip_027,1,,0
+02_clip_000,2,,0
+02_clip_001,2,,0
+02_clip_002,2,,0
+02_clip_003,2,,0
+02_clip_004,2,,0
+02_clip_005,2,,0
+02_clip_006,2,,0
+02_clip_007,2,,0
+02_clip_008,2,,0
+02_clip_009,2,,0
+02_clip_010,2,,0
+02_clip_011,2,,0
+02_clip_012,2,We are starting the straighten up and fly right maneuver where the spacecraft will jettison the entry balance masses in preparation for parachute deploy and to roll over to give the radar a better look at the ground. The application indicates shoot deploy. The navigation has confirmed that the parachute has deployed and we are seeing significant deceleration in the velocity. Our current velocity is.,65
+02_clip_013,2,is 148 meters per second at an altitude of about 12 kilometers from the surface of Mars. Heat shield set. Perseverance has now slowed to subsonic speeds and the heat shield has been separated. This allows both the radar and the cameras to get their first look at the surface. Current velocity is 145 meters per second at an altitude of about 9.5 kilometers above the surface.,67
+02_clip_014,2,"Nav filter converge. Velocity solution, 3.3 meters per second. Altitude, 7.4 kilometers. Now has radar lock on the ground. Current velocity is about 100 meters per second. 6.6 kilometers above the surface.",32
+02_clip_015,2,Perseverance is continuing to descend on the parachute. We are coming up on the initialization of terrain relative navigation and subsequently the priming of the landing engines. Our current velocity is about 90 meters per second at an altitude of 4.2 kilometers. OVF valid. We have confirmation that the lander vision system has produced a valid solution and part of terrain relative navigation. Priming.,64
+02_clip_016,2,PBA is a nominal. We have timing of the landing engines. Backshell set. Current velocity is 83 meters per second at about 2.6 kilometers from the surface of Mars. We have confirmation that the backshell has separated. We are currently performing the divert maneuver. Current velocity is about 75 meters per second at an altitude of about a kilometer off the surface of Mars.,64
+02_clip_017,2,"TRN safety bravo. We have completed our terrain relative navigation. Current speed is about 30 meters per second, altitude about 300 meters off the surface of Mars. We have started our constant velocity accordion, which means we are conducting the sky crane, about to conduct the sky crane maneuver. Sky crane maneuver has started. Sky crane maneuver has started.",59
+02_clip_018,2,"About 20 meters off the surface. We're getting signals from MRO. Tango Delta. Touchdown confirmed. Perseverance safely on the surface of Mars, ready to begin seeking the sands of past life.",31
+03_clip_000,3,"The first portion of this video will cover the sequence of tasks for the first extravehicular activity, or EVA, which installs the International Space Station Rollout Solar Array, known as IROSA, at the Tu-Alpha work site. The crew on the robotic arm will be referred to as EVSSRMS, and will be shown with red stripes. The second crew member, wearing an all-white suit, will be referred to as EVFreeFlow. Both crew members exit the airlock carrying tool bags required for the EVA. They translate port to the pallet holding the arrays. Once there.",93
+03_clip_001,3,the crew begins preparing the arrays for installation. Preparation includes releasing one bolt that holds the arrays in their folded configuration. EVSSRMS also begins configuring part of the lower array for installation on a later EVA. EVFreeFloat continues preparing the upper array for removal by releasing locking mechanisms from the two bolts that's,53
+03_clip_002,3,"secure it to the pallet. EVSSRMS then translates off the pallet and continues upward, retrieving a foot restraint along the way.",21
+03_clip_003,3,"Working with the robotic arm operators inside the station, they install the foot restraint onto the arm and ingress it. EV FreeFloat releases the pallet bolts in stages. First, releasing the first bolt halfway, translating to and releasing the second bolt fully, then returning to the first and holding in position until EV SSRMS is ready. While EV FreeFloat works the pallet bolts, EV SSRMS releases bolts on vital points.",70
+03_clip_004,3,"vibrational dampeners and rotates them to their ready position. EVSSRMS then repositions to prepare the array for release. EVFreeFloat releases the rest of the turns on the final bolt, securing the array to the pallet.",35
+03_clip_005,3,"Working with the ARM operators, EVSS RMS removes the array from the pallet and maneuvers it towards the install location. Meanwhile, at the pallet, EVFreeFlow completes several cleanup steps before retrieving a bag and translating further port to the 2Alpha installation site.",42
+03_clip_006,3,"Once both crew members are in position, EVFreeFloat gives the final go for installation. The crew then works together to install the array onto the mounting bracket. This begins with a temporary installation, allowing EVSSRMS to reposition for the unfolding sequence.",41
+03_clip_007,3,"EVSS RMS releases a bolt and egresses the arm. EVFreeFloat then pushes the free half of the array to the EVSS RMS, allowing it to be captured in a temporary configuration. The crew then bolts the two sides of the array together at the hinge.",45
+03_clip_008,3,The DSS RMS translates back to the robotic arm to reconfigure the foot restraint.,14
+03_clip_009,3,"EB-FreeFlow works the eight bolts that secure the array to the mounting bracket, finalizing its structural installation. With Irosa fully secure, the crew begins installing the power cables that route electricity from the array to station. This involves installing sets of cables, starting with four connections at the array, before moving to the existing array's panel. The same operations are repeated.",61
+03_clip_010,3,"are performed on both sides. The crew starts by demating one branch of the new Y cable set. They then demate one of the two existing connections from station power and splice in the new Y cable. They repeat this for the second connection, fully tying the new array into the legacy system. This configuration allows power to be drawn from both the legacy and new arrays.",67
+03_clip_011,3,"After cable installation, the crew repositions for array deployment. EVSSRMS releases two bolts in the middle of the array, enabling Erosa to deploy. Full deployment takes about 12 minutes on orbit. At full deployment, EVSSRMS releases the final two bolts, which tension the array and allow it to rigidize. EVFreeFloat monitors the first portion of the deployment before translating back to the pallet. There they begin releasing the two support beams that separate the lower and upper arrays.",78
+03_clip_012,3,"Once the array is fully deployed and tensioned, EVSSRMS meets EVFreeFloat at the pallet to assist in relocating the beams. This involves rotating the beams 90 degrees to clear them from the removal path of the lower array.",38
+03_clip_013,3,"This completes the tasks for EVA number one. The crew then translates back to the airlock and ingresses. The tasks for EVA two are largely similar. The crew will install the next array on the starboard side at the three Bravo location. This is the furthest outboard array, meaning the robotic arm cannot reach the installation site and requires a manual handoff between the two.",65
+03_clip_014,3,"crew members. Other than the following sequences, the EVA-2 procedures are the same. As in EVA number 1, EVSSRMS removes the array from the pallet using the robotic arm and maneuvers it outboard. Once at the arms for this reach, EVSSRMS hands the array to EVFreeFloat, who is ingressed at pre-positioned foot restraint. EVSSRMS egresses the arm and translates to the base of EV FreeFloat's foot restraint. The restraint is yawed approximately 120 degrees so the array points outward. EVSSRMS",80
+03_clip_015,3,"then transfer alert to another foot restraint and ingresses before taking control of the array. eFree FreeFloat egresses their restraint, translates to EVSSRMS, and rotates them until the Erosa is aligned for installation.",33
+04_clip_000,4,"The James Webb Space Telescope is the next premier space observatory. It will extend the discoveries of the Hubble Space Telescope and observe the birthplaces of planets, stars, and galaxies. It is named after James Webb, NASA's second administrator and champion of many NASA studies.",45
+04_clip_001,4,"science missions. At three stories high and the size of a tennis court, this will be the largest telescope ever sent into space. And a hundred times more powerful than Hubble. It is so big it has to fold to fit into the rocket only five and a half meters wide and unfold segment by segment once in space.",59
+04_clip_002,4,"Webb's mirrors are coated with a super thin layer of gold that is about a thousand atoms thick to optimize their reflectivity in the infrared. Webb will launch from French Guiana. It is launched near the equator, taking advantage of Earth's greater rotation speed there to boost launch performance. Webb will orbit the sun one million miles from Earth at the second sun-Earth Lagrange",64
+04_clip_003,4,"The telescope will observe infrared light with unprecedented sensitivity. It will see the first galaxies, born after the Big Bang, over 13.5 billion years ago. Webb's infrared cameras are so sensitive, they must block light from the sun, earth and moon. The five-layer sun shield is like having sunblock of SPF 1 million.",53
+04_clip_004,4,is an international mission with contributions from the European Space Agency and Canadian Space Agency. Scientists all over the world will be able to use Webb.,26
+04_clip_005,4,to explore further into space and back into time.,9
+05_clip_000,5,"Hurricane Harvey, Irma and Maria wreaked havoc when they made landfall. They were all categorized as major hurricanes, but part of what made them so dangerous was how they rapidly intensified before moving inland. When hurricanes intensify a large amount in a short period of time, scientists call this process rapid intensification. This is the hardest aspect of a storm to forecast and it can be most critical to people's lives. While any hurricane can threaten lives and cause damage with storm surges, floods and extreme weather,",87
+05_clip_001,5,"winds, a rapidly intensifying hurricane can greatly increase these risks while giving populations limited time to prepare and evacuate. Rapid intensification occurs when a hurricane's maximum sustained winds increase at least 35 miles per hour in 24 hours and often results in major hurricanes. The latest Atlantic storm to rapidly intensify was Hurricane Maria, which developed from a category 1 to a category 5 hurricane in less than 18 hours. In the past few decades...",75
+05_clip_002,5,"forecasting errors for tracking hurricanes have decreased. While intensity forecast errors have shown recent improvement, significant errors can still occur because of rapidly intensifying storms. There are, however, clues to a rapidly intensifying hurricane that can be seen from NASA satellites. Scientists say ocean water needs to be warm, 80 degrees Fahrenheit or higher. There also needs to be low vertical wind shear, meaning winds that don't change much with altitude so that the central part of the storm doesn't get",81
+05_clip_003,5,"tilted over or ripped apart. A key indicator of a potentially rapidly intensifying storm is a symmetrical deep ring of precipitation surrounding the eye. Rapidly intensifying storms typically occur up to twice in a hurricane season. But in 2017, we have seen four storms rapidly intensify, and scientists attribute this to warmer ocean waters and favorable winds. But these key ingredients don't always lead to rapid intensification, proving that it's a much more complex problem. Researchers.",76
+05_clip_004,5,"Scientists say there are many small-scale processes, such as those associated with deep thunderstorms, that influence how strong a hurricane becomes. Satellites such as NASA's Global Precipitation Measurement Mission can observe precipitation inside evolving storms and help scientists better understand how these processes come together to intensify hurricanes.",48
+05_clip_005,5,,0
+06_clip_000,6,"Hi everybody. We live in historic times, even what feels like divided times. It felt that way in the 1960s as well. Yet when we recall the challenges of the 60s, we might also recall the triumphs of the 60s. Especially that awe-inspiring triumph that closed out the decade in July of 1960.",53
+06_clip_001,6,"It was a triumph that came in the shape of a boot print. It was one small step, that one giant leap for all of humanity. It was Apollo 11, whose 55th anniversary we are honored to celebrate this week. This can unite.",43
+06_clip_002,6,"troubled country in troubled times, and no moment united the country quite like when the eagle landed as all of planet Earth watched from below. No moment dazzled humanity quite like when Neil Armstrong and Buzz Aldrin with Mike Collins orbiting overhead set foot on the surface of the moon. We are",52
+06_clip_003,6,"are in politically divided times again. As we work through this current time of challenge and unacceptable political violence, let this Apollo 11 anniversary be a time of reflection and, I hope, of healing. Some may say that unity in divided times is an impossible dream. What about the-",49
+06_clip_004,6,"unity of Apollo 11. Some may say that our brightest days are behind us, but what will happen when humanity gathers once again in shared reverence to watch a crew of Artemis astronauts take to the heavens and then when humanity sets foot once again on the surface of the moon? The day will be a triumph for all.",59
+06_clip_005,6,"for humanity's capacity to work together, for our shared will to dream new dreams. Because when we can work together up there, we can live together down here. In the name of peace.",33
+07_clip_000,7,"I'm Stephen King, a 3D artist, and I get to make images for the X59 Quest. My job really involves...",20
+07_clip_001,7,"working with the engineers from the get-go and getting the data from them and getting 3D models so I can do my job in producing the images for them. And usually what that is is beautiful images, beautiful renders, and pre-vising this thing to make it fly, take off, and really showcasing the features of this aircraft. My favorite part of the X-59 is the long nose. It's something so unique to this aircraft that we really don't get to do anything like this with any other aircrafts that we get to touch.",93
+07_clip_002,7,"Part of the process of finding references for X-59 is looking through NASA's catalog of other X-planes and seeing what features we can take from those and apply it to X-59. We really get to showcase not only how long the plane is, but the X-VS camera system that's being used. And the X-59 pilots, they're going to be flying this thing without a forward-facing window, which is really awesome because they're going to be looking at a computer screen that's showing them what would be there. And that's something out of sci-fi, if you ask me. In my free time, I really...",103
+07_clip_003,7,"I really don't like to do anything related to the computer. I like to work with my hands actually. So I do a lot of scale models and action figure repainting. That's skills that actually translate back over to the computer. I like to recharge by going hiking, biking, kayaking. That's really what gets me rejuvenated. If I'm not learning at work, I'm not really pushing myself. And that's important to me. I wanna stay on my toes and I want to be able to learn new things. We've been doing these images.",93
+07_clip_004,7,"for years now and to finally see it coming together is just so exciting and I'm excited for first flight and to see all that hard work and see all the graphics, everything come together, it's gonna be awesome. Yeah, I definitely have the coolest job in the world.",49
+08_clip_000,8,,0
+08_clip_001,8,,0
+08_clip_002,8,,0
+08_clip_003,8,,0
+09_clip_000,9,,0
+09_clip_001,9,,0
+09_clip_002,9,,0
+09_clip_003,9,,0
+09_clip_004,9,,0
+09_clip_005,9,,0
+09_clip_006,9,,0
+09_clip_007,9,,0
+09_clip_008,9,,0
+10_clip_000,10,,0
+10_clip_001,10,,0
+10_clip_002,10,,0
+10_clip_003,10,,0
+10_clip_004,10,,0

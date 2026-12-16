@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NASA Archive Search</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f7f9; --panel:#ffffff; --ink:#14171f; --muted:#5d6472; --line:#e3e6eb;
+  --accent:#1d5fd6; --accent-soft:#e8f0fe; --good:#1a7f4b; --warn:#b35c00; --bad:#b42318;
+  --bar:#1d5fd6; --bar-2:#9db8ee;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0d1017; --panel:#151a23; --ink:#e8ebf1; --muted:#9aa3b2; --line:#262d3a;
+         --accent:#6ea0ff; --accent-soft:#1b2740; --good:#4cc38a; --warn:#f0a24a; --bad:#f2766b;
+         --bar:#6ea0ff; --bar-2:#34507f; }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:var(--panel)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.brand h1{font-size:19px;margin:0;letter-spacing:-.01em}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{border:0;background:none;color:var(--muted);font:inherit;font-weight:500;padding:8px 12px;border-radius:8px;cursor:pointer}
+nav button.on{background:var(--accent-soft);color:var(--accent)}
+main{padding:26px 0 60px}
+.searchbar{display:flex;gap:8px;flex-wrap:wrap}
+.searchbar input{flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit}
+.searchbar select,.searchbar button{padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit}
+.searchbar button{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600;cursor:pointer}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 4px}
+.chip{font-size:13px;padding:5px 10px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);cursor:pointer}
+.meta{color:var(--muted);font-size:13px;margin:14px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#000;display:block}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:15px;margin:0;line-height:1.35}
+.card .desc{color:var(--muted);font-size:13.5px;margin:0}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+.mono{font-family:"IBM Plex Mono",monospace;font-size:12px}
+.tag{display:inline-block;padding:2px 7px;border-radius:6px;font-size:11.5px;font-weight:600}
+.tag.speech{background:rgba(26,127,75,.12);color:var(--good)}
+.tag.silent{background:rgba(179,92,0,.12);color:var(--warn)}
+.card a{color:var(--accent);text-decoration:none;font-size:13px}
+.cmp{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media (max-width:900px){.cmp{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.cmp{grid-template-columns:1fr}}
+.col{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+.col h4{margin:0 0 10px;font-size:14px}
+.mini{display:flex;gap:8px;padding:7px 0;border-top:1px solid var(--line);align-items:center}
+.mini img{width:64px;height:36px;object-fit:cover;border-radius:4px;background:#000;flex:none}
+.mini .t{font-size:12.5px;line-height:1.3}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:16px}
+.panel h2{font-size:16px;margin:0 0 4px}
+.panel .sub{color:var(--muted);font-size:13px;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.03em}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.barrow{display:grid;grid-template-columns:190px 1fr 52px;gap:10px;align-items:center;margin:8px 0;font-size:13.5px}
+.track{height:12px;background:var(--line);border-radius:6px;overflow:hidden}
+.fill{height:100%;background:var(--bar);border-radius:6px}
+.fill.dim{background:var(--bar-2)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi b{display:block;font-size:24px;letter-spacing:-.02em}
+.kpi span{color:var(--muted);font-size:12.5px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.step .n{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-size:12px}
+.step h4{margin:4px 0 6px;font-size:14.5px}
+.step p{margin:0;color:var(--muted);font-size:13px}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;padding:18px 0}
+.hidden{display:none}
+.card .thumb{position:relative;cursor:pointer}
+.card .thumb .play{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:opacity .15s;background:rgba(0,0,0,.25)}
+.card .thumb:hover .play{opacity:1}
+.card .thumb .play span{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;color:#111;font-size:20px;padding-left:4px}
+.modal.hidden{display:none}
+.modal{position:fixed;inset:0;background:rgba(5,8,14,.78);display:grid;place-items:center;padding:16px;z-index:10}
+.modal .box{background:var(--panel);border-radius:14px;max-width:900px;width:100%;overflow:hidden;border:1px solid var(--line)}
+.modal video{width:100%;display:block;background:#000;max-height:70vh}
+.modal .info{padding:14px 18px}
+.modal .info h3{margin:0 0 4px;font-size:16px}
+.modal .info p{margin:6px 0 0;color:var(--muted);font-size:13.5px}
+.modal .close{float:right;border:0;background:none;color:var(--muted);font-size:22px;cursor:pointer;line-height:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div class="brand">
+      <h1>NASA Archive Search</h1>
+      <p>Semantic search over AI-generated metadata for 104 NASA video clips</p>
+    </div>
+    <nav>
+      <button data-tab="search" class="on">Search</button>
+      <button data-tab="compare">Compare indexes</button>
+      <button data-tab="results">Evaluation</button>
+      <button data-tab="how">How it works</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- SEARCH -->
+  <section id="tab-search">
+    <form class="searchbar" id="f-search">
+      <input id="q" placeholder="Describe what you are looking for, e.g. rover landing on Mars" autocomplete="off">
+      <select id="version">
+        <option value="C_generated_metadata">Generated metadata</option>
+        <option value="D_metadata_+_transcript">Metadata + transcript</option>
+        <option value="B_vision_only">Vision only</option>
+        <option value="A_transcript_only">Transcript only</option>
+      </select>
+      <button>Search</button>
+    </form>
+    <div class="chips" id="examples"></div>
+    <div class="meta" id="s-meta"></div>
+    <div class="grid" id="s-results"><div class="empty">Type a query to search the archive.</div></div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="tab-compare" class="hidden">
+    <form class="searchbar" id="f-compare">
+      <input id="cq" placeholder="Same query, four indexes, e.g. rocket engine test" autocomplete="off">
+      <button>Compare</button>
+    </form>
+    <p class="meta">Each column searches a different version of the index. Silent clips have no transcript, so the transcript-only index cannot find them.</p>
+    <div class="cmp" id="c-results"></div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="tab-results" class="hidden">
+    <div class="kpis" id="kpis"></div>
+    <div class="panel">
+      <h2>Retrieval (RQ3): does generated metadata make clips easier to find?</h2>
+      <p class="sub" id="r-sub">Mean Reciprocal Rank over test queries; higher is better.</p>
+      <div id="r-bars"></div>
+      <table id="r-table" style="margin-top:14px"></table>
+    </div>
+    <div class="panel">
+      <h2>Metadata quality (RQ1): clips with speech vs silent clips</h2>
+      <p class="sub">ROUGE-1 F1 against NASA's own metadata, and LLM-judge overall score (1–5). NASA's reference describes the whole video, so absolute scores are low by design; the comparison is what matters.</p>
+      <table id="q-table"></table>
+    </div>
+  </section>
+
+  <!-- HOW -->
+  <section id="tab-how" class="hidden">
+    <div class="panel">
+      <h2>Pipeline</h2>
+      <p class="sub">Steps 1–4 run offline on a laptop GPU (RTX 5060, 8 GB). This service runs step 5 on CPU.</p>
+      <div class="steps">
+        <div class="step"><div class="n">01</div><h4>Ingest</h4><p>10 NASA videos from the public Image and Video Library API, cut into 30-second clips with ffmpeg.</p></div>
+        <div class="step"><div class="n">02</div><h4>Transcribe</h4><p>faster-whisper (medium) on GPU; checked against NASA captions with WER.</p></div>
+        <div class="step"><div class="n">03</div><h4>See</h4><p>Qwen2.5-VL-7B (4-bit) labels the best frame of each clip and describes what is visible.</p></div>
+        <div class="step"><div class="n">04</div><h4>Write metadata</h4><p>LangGraph agent with InternLM3-8B (4-bit): routes speech vs silent clips, validates JSON, retries.</p></div>
+        <div class="step"><div class="n">05</div><h4>Search</h4><p>all-MiniLM-L6-v2 embeddings in Qdrant, served by FastAPI in Docker.</p></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>API</h2>
+      <p class="sub">Interactive docs at <a href="/docs">/docs</a>.</p>
+      <table>
+        <tr><th>Endpoint</th><th>Purpose</th></tr>
+        <tr><td class="mono">GET /api/search?q=&amp;version=&amp;k=</td><td>Semantic search in one index version</td></tr>
+        <tr><td class="mono">GET /api/compare?q=</td><td>Same query against all four versions</td></tr>
+        <tr><td class="mono">GET /api/clip/{clip_id}</td><td>Full metadata for one clip</td></tr>
+        <tr><td class="mono">GET /api/eval</td><td>Evaluation results</td></tr>
+        <tr><td class="mono">POST /api/ask</td><td>RAG answer with cited clips (when an LLM is configured)</td></tr>
+        <tr><td class="mono">GET /health</td><td>Health check</td></tr>
+      </table>
+    </div>
+  </section>
+</main>
+
+<div class="modal hidden" id="modal"><div class="box">
+  <video id="player" controls playsinline preload="metadata"></video>
+  <div class="info"><button class="close" id="m-close" aria-label="Close">×</button>
+    <h3 id="m-title"></h3><div class="mono" id="m-meta"></div><p id="m-desc"></p>
+    <p style="font-size:12px">Video streams from NASA's servers; only this clip's 30 seconds play.</p></div>
+</div></div>
+
+<footer>
+  <div class="wrap">Video source: NASA Image and Video Library (images.nasa.gov). Metadata is AI-generated and may contain errors; NASA's own pages are linked on each clip. Not affiliated with or endorsed by NASA.</div>
+</footer>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const CLIPS = {};
+const fmt = s => { s = Math.round(s); return `${Math.floor(s/60)}:${String(s%60).padStart(2,"0")}`; };
+const LABEL = {A_transcript_only:"Transcript only", B_vision_only:"Vision only",
+               C_generated_metadata:"Generated metadata", "D_metadata_+_transcript":"Metadata + transcript"};
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll("main > section").forEach(s => s.classList.toggle("hidden", s.id !== "tab-" + b.dataset.tab));
+  if (b.dataset.tab === "results") loadEval();
+});
+
+const EXAMPLES = ["rover descending under a parachute", "rocket engine test", "astronauts training in water",
+                  "hurricanes seen from space", "moon landing anniversary", "telescope mirror"];
+$("#examples").innerHTML = EXAMPLES.map(e => `<span class="chip">${esc(e)}</span>`).join("");
+document.querySelectorAll(".chip").forEach(c => c.onclick = () => { $("#q").value = c.textContent; doSearch(); });
+
+function card(r){
+  const speech = r.has_speech ? '<span class="tag speech">speech</span>' : '<span class="tag silent">silent</span>';
+  return `<div class="card">
+    <div class="thumb" data-clip="${esc(r.clip_id)}" title="Play this clip"><img src="${esc(r.thumbnail)}" alt="" loading="lazy" onerror="this.style.visibility='hidden'"><div class="play"><span>▶</span></div></div>
+    <div class="body">
+      <div class="row"><span class="mono">${esc(r.clip_id)} · ${fmt(r.start_sec)}–${fmt(r.end_sec)}</span>${speech}</div>
+      <h3>${esc(r.title)}</h3>
+      <p class="desc">${esc(r.description)}</p>
+      <div class="row" style="margin-top:auto"><a href="${esc(r.page_url)}" target="_blank" rel="noopener">Source video ↗</a><span class="mono">score ${r.score.toFixed(3)}</span></div>
+    </div></div>`;
+}
+
+async function doSearch(){
+  const q = $("#q").value.trim(); if (q.length < 2) return;
+  $("#s-meta").textContent = "Searching…";
+  const res = await fetch(`/api/search?q=${encodeURIComponent(q)}&version=${encodeURIComponent($("#version").value)}&k=9`);
+  const d = await res.json();
+  $("#s-meta").textContent = `${d.results.length} clips · ${LABEL[d.version]} index · ${d.latency_ms} ms`;
+  d.results.forEach(r => CLIPS[r.clip_id] = r);
+  $("#s-results").innerHTML = d.results.map(card).join("") || '<div class="empty">No results.</div>';
+}
+$("#f-search").onsubmit = e => { e.preventDefault(); doSearch(); };
+
+$("#f-compare").onsubmit = async e => {
+  e.preventDefault();
+  const q = $("#cq").value.trim(); if (q.length < 2) return;
+  const d = await (await fetch(`/api/compare?q=${encodeURIComponent(q)}&k=5`)).json();
+  $("#c-results").innerHTML = Object.values(d.versions).map(v => `<div class="col"><h4>${esc(v.label)}</h4>${
+    v.results.map(r => (CLIPS[r.clip_id] = r, `<div class="mini"><div class="thumb" data-clip="${esc(r.clip_id)}" style="flex:none"><img src="${esc(r.thumbnail)}" alt=""></div><div class="t"><b>${esc(r.title)}</b><br><span class="mono">${esc(r.clip_id)} · ${r.score.toFixed(2)}</span></div></div>`)).join("")
+  }</div>`).join("");
+};
+
+const player = $("#player");
+let clipEnd = 0;
+function openClip(id){
+  const r = CLIPS[id]; if (!r || !r.video_url) return;
+  clipEnd = r.end_sec;
+  player.src = `${encodeURI(r.video_url)}#t=${r.start_sec},${r.end_sec}`;
+  player.poster = r.thumbnail;
+  $("#m-title").textContent = r.title;
+  $("#m-meta").textContent = `${r.clip_id} · ${fmt(r.start_sec)}–${fmt(r.end_sec)} of “${r.video_title}”`;
+  $("#m-desc").textContent = r.description;
+  $("#modal").classList.remove("hidden");
+  player.play().catch(() => {});
+}
+function closeClip(){ player.pause(); player.removeAttribute("src"); player.load(); $("#modal").classList.add("hidden"); }
+player.addEventListener("timeupdate", () => { if (clipEnd && player.currentTime >= clipEnd) player.pause(); });
+document.addEventListener("click", e => {
+  const t = e.target.closest(".thumb"); if (t) openClip(t.dataset.clip);
+  if (e.target.id === "modal" || e.target.id === "m-close") closeClip();
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeClip(); });
+
+let evalLoaded = false;
+async function loadEval(){
+  if (evalLoaded) return; evalLoaded = true;
+  const d = await (await fetch("/api/eval")).json();
+  const a = d.archive;
+  const best = d.retrieval_summary.reduce((m, r) => r.MRR > m.MRR ? r : m, d.retrieval_summary[0] || {MRR:0});
+  const tx = d.retrieval_summary.find(r => r.version === "A_transcript_only") || {};
+  $("#kpis").innerHTML = [
+    [a.clips, "clips indexed"], [a.videos, "source videos"], [a.silent_clips, "clips with no speech"],
+    [best.MRR?.toFixed(2), "best MRR (" + (LABEL[best.version] || "") + ")"], [tx.MRR?.toFixed(2), "MRR, transcript only"]
+  ].map(([v, l]) => `<div class="kpi"><b>${v ?? "–"}</b><span>${esc(l)}</span></div>`).join("");
+  const n = new Set(d.retrieval_per_query.map(r => r.query)).size;
+  $("#r-sub").textContent = `Fixed benchmark: ${n} test queries whose correct video is known in advance, scored once offline. It does not change when you search. Mean Reciprocal Rank; higher is better.`;
+  $("#r-bars").innerHTML = d.retrieval_summary.map(r => `<div class="barrow"><span>${esc(LABEL[r.version])}</span>
+    <div class="track"><div class="fill ${r.version === best.version ? "" : "dim"}" style="width:${(r.MRR*100).toFixed(0)}%"></div></div>
+    <span class="mono" style="text-align:right">${r.MRR.toFixed(3)}</span></div>`).join("");
+  const cols = ["P@1","P@5","Hit@10","MRR"];
+  $("#r-table").innerHTML = `<tr><th>Index</th>${cols.map(c => `<th class="num">${c}</th>`).join("")}</tr>` +
+    d.retrieval_summary.map(r => `<tr><td>${esc(LABEL[r.version])}</td>${cols.map(c => `<td class="num">${(+r[c]).toFixed(2)}</td>`).join("")}</tr>`).join("");
+  const fields = ["description","summary","keywords","title","topic"];
+  const get = (rows, f, g, key) => { const r = rows.find(x => x.field === f && x.group === g); return r ? (+r[key]).toFixed(2) : "–"; };
+  $("#q-table").innerHTML = `<tr><th>Field</th><th class="num">ROUGE-1 F1 · speech</th><th class="num">ROUGE-1 F1 · silent</th><th class="num">Judge · speech</th><th class="num">Judge · silent</th></tr>` +
+    fields.map(f => `<tr><td>${f}</td><td class="num">${get(d.rouge_summary,f,"speech","R1_F1")}</td><td class="num">${get(d.rouge_summary,f,"silent","R1_F1")}</td>
+    <td class="num">${get(d.judge_summary,f,"speech","overall")}</td><td class="num">${get(d.judge_summary,f,"silent","overall")}</td></tr>`).join("");
+}
+</script>
+</body>
+</html>

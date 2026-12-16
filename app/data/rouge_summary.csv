@@ -1,0 +1,16 @@
+field,group,n,R1_P,R1_R,R1_F1,RL_F1
+title,all,104,0.269,0.133,0.169,0.162
+title,speech,45,0.217,0.151,0.169,0.159
+title,silent,59,0.309,0.12,0.169,0.164
+description,all,104,0.354,0.098,0.143,0.101
+description,speech,45,0.448,0.141,0.203,0.136
+description,silent,59,0.282,0.065,0.098,0.074
+summary,all,104,0.371,0.054,0.09,0.074
+summary,speech,45,0.456,0.073,0.12,0.095
+summary,silent,59,0.306,0.04,0.067,0.059
+keywords,all,104,0.242,0.127,0.152,0.119
+keywords,speech,45,0.293,0.174,0.198,0.17
+keywords,silent,59,0.203,0.091,0.117,0.079
+topic,all,104,0.369,0.099,0.15,0.143
+topic,speech,45,0.325,0.117,0.165,0.148
+topic,silent,59,0.403,0.085,0.138,0.138

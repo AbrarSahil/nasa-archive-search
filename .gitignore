@@ -1,0 +1,13 @@
+# large media (videos are public on images.nasa.gov; re-download with notebook 01)
+raw_videos/
+clips/
+frames_candidates/
+captions/
+# generated
+qdrant_db/
+nasa_app/
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
