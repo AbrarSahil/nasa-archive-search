@@ -1,6 +1,6 @@
 # NASA Archive Search: Agentic Video Metadata and Semantic Search
 
-**Live demo:** LIVE_URL_HERE (free instance: the first load after a quiet period takes about a minute)
+**Live demo:** https://nasa-archive-search.onrender.com (free instance: the first load after a quiet period takes about a minute)
 
 An end-to-end pipeline that watches and listens to video, writes searchable metadata with local LLMs, and serves semantic search over it. It replicates my MSc capstone (agentic metadata generation for a TV news archive, QUB) on a fully public dataset: 10 videos from the NASA Image and Video Library, cut into 104 thirty-second clips.
 
