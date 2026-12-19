@@ -14,8 +14,10 @@ Endpoints
   GET  /api/eval         evaluation results (RQ1 + RQ3)
   POST /api/ask          RAG answer (only if an LLM endpoint is configured)
 """
+import asyncio
 import os
 import time
+import urllib.request
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import Literal
@@ -128,6 +130,21 @@ def read_csv_records(name):
     return pd.read_csv(p).fillna("").to_dict("records") if p.exists() else []
 
 
+KEEP_ALIVE_MINUTES = 10   # Render free instances sleep after 15 idle minutes
+
+
+async def keep_alive(base_url: str):
+    """Ping our own public /health URL so the free instance never sits idle.
+    The request goes through Render's proxy, so it counts as inbound traffic."""
+    url = base_url.rstrip("/") + "/health"
+    while True:
+        await asyncio.sleep(KEEP_ALIVE_MINUTES * 60)
+        try:
+            await asyncio.to_thread(lambda: urllib.request.urlopen(url, timeout=30).read(512))
+        except Exception as e:          # never let a failed ping crash the app
+            print("keep-alive ping failed:", e)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     t0 = time.time()
@@ -135,7 +152,12 @@ async def lifespan(app: FastAPI):
     embedder = state.get("embedder") or load_embedder()   # tests may inject one
     state.update(df=df, embedder=embedder, qdrant=build_index(df, embedder),
                  startup_seconds=round(time.time() - t0, 1))
+    # Render sets RENDER_EXTERNAL_URL automatically; locally this stays off
+    public_url = os.getenv("KEEP_ALIVE_URL") or os.getenv("RENDER_EXTERNAL_URL")
+    task = asyncio.create_task(keep_alive(public_url)) if public_url else None
     yield
+    if task:
+        task.cancel()
     state["qdrant"].close()
 
 
@@ -164,11 +186,12 @@ def index():
     return FileResponse(BASE / "static" / "index.html")
 
 
-@app.get("/health")
+@app.api_route("/health", methods=["GET", "HEAD"])
 def health():
     return {"status": "ok", "clips": len(state["df"]), "collections": list(VERSIONS),
             "embedding_model": EMBED_MODEL + " (FastEmbed / ONNX)", "startup_seconds": state["startup_seconds"],
-            "rag_enabled": bool(os.getenv("LLM_API_KEY"))}
+            "rag_enabled": bool(os.getenv("LLM_API_KEY")),
+            "keep_alive": bool(os.getenv("KEEP_ALIVE_URL") or os.getenv("RENDER_EXTERNAL_URL"))}
 
 
 @app.get("/api/search")
